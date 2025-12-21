@@ -166,3 +166,126 @@ ul li a:hover{
     color: black;
 }
 
+
+.form{
+    width: 250px;
+    height: 390px;
+    background: linear-gradient(to top, rgba(0,0,0,0.6)5%, rgba(0,0,0,0.6)5%);
+    position: absolute;
+    top: 125px;
+    left: 890px;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.form h2{
+    width: 220px;
+    font-family: sans-serif;
+    text-align: center;
+    color: #ff7200;
+    font-size: 22px;
+    border-radius: 10px;
+    margin: 2px;
+    padding:8px;
+}
+
+.form input{
+    width: 240px;
+    height: 35px;
+    background: transparent;
+    border-bottom: 1px solid #ff7200;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    color: #fff;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+
+.form input:focus{
+    outline:none;
+}
+
+::placeholder{
+    font-family: Arial;
+}
+
+.btn1{
+    width: 240px;
+    height: 40px;
+    background: #ff7200;
+    border: none;
+    margin-top: 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #fff;
+    transition: 0.4s ease-in-out;
+}
+
+.btn1:hover{
+    background-color: #c0c0c0;
+}
+
+.btn1 a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.form .link{
+    font-family: Arial;
+    font-size: 17px;
+    padding-top: 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.form .link a{
+    text-decoration: none;
+    color: #ff7200;
+}
+
+.liw {
+    padding-top: 15px;
+    padding-bottom: 10px;
+    text-align: center;
+    color: #fff;
+    font-family: Arial;
+    margin-bottom: 10px;
+}
+
+.social-icons-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.social-icons-container a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.social-icons-container a:hover {
+    background: rgba(255, 114, 0, 0.2);
+    transform: translateY(-3px);
+}
+
+.social-icons-container ion-icon {
+    font-size: 40px;
+    color: white;
+}
+
+.social-icons-container ion-icon:hover {
+    color: #ff7200;
+}
+
